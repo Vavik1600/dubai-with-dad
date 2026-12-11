@@ -1,46 +1,47 @@
 const HOTELS = [
   {
-    id: 'ramada-downtown',
-    name: 'Ramada by Wyndham Downtown Dubai',
-    shortName: 'Ramada Downtown',
-    stars: 4,
-    starsLabel: '4★ Апарт-отель',
+    id: 'swissotel-al-murooj',
+    name: 'Swissotel Al Murooj Dubai',
+    shortName: 'Swissotel 5★',
+    stars: 5,
+    starsLabel: '5★ Курорт в центре',
     rating: '9.0 / 10',
     district: 'Downtown Dubai',
     category: 'walk',
     categoryLabel: 'Пешком до башни',
-    distanceMeters: 450,
-    distanceText: '450 м · 6 мин пешком',
-    distanceShort: '450 м',
+    distanceMeters: 500,
+    distanceText: '500 м · 6 мин пешком',
+    distanceShort: '500 м',
     modeShort: '6 мин пешком',
-    price: 177005,
-    priceNote: 'без питания (RO), Pegas Touristik',
-    priceBB: 197109,
+    price: 162240,
+    priceNote: 'с завтраками (BB), SPACE TRAVEL',
+    priceBB: 162240,
     priceBBOp: 'SPACE TRAVEL',
-    priceHB: 226352,
-    meal: 'Без питания (RO) · BB от 197 109 ₽',
+    priceHB: null,
+    priceHBOp: null,
+    meal: 'Завтраки (BB) — 162 240 ₽',
     flight: 'С перелётом из Москвы, 01–07.03.2027',
-    beach: 'Бесплатный шаттл на пляж Kite Beach',
-    pool: 'Открытый подогреваемый бассейн, сауна и тренажёрный зал',
-    airport: '15 мин от аэропорта DXB',
-    roomHighlight: 'Просторные сьюты от 60 м² с гостиной и балконом',
-    badge: 'Ближе всех к башне',
-    image: 'images/ramada-downtown.jpg',
-    sletatUrl: 'https://sletat.ru/uae/downtown_dubai/ramada_by_wyndham_downtown_dubai/',
-    levelTravelUrl: 'https://level.travel/hotels/206964-Ramada_Downtown_Dubai',
+    beach: 'Бесплатный шаттл на пляж La Mer / Kite Beach',
+    pool: 'Большой курортный бассейн в зелёном саду, теннис, спа и сауна',
+    airport: '14 мин от аэропорта DXB',
+    roomHighlight: 'Просторные номера 40+ м² с видом на сад или небоскрёбы',
+    badge: '5★ в 500 м от башни',
+    image: 'images/swissotel-al-murooj.jpg',
+    sletatUrl: 'https://sletat.ru/uae/downtown_dubai/swissotel_al_murooj_dubai/',
+    levelTravelUrl: 'https://level.travel/hotels/155107-Swissotel_Al_Murooj_Dubai',
     pitch:
-      'Буквально в пяти минутах от поющих фонтанов и Бурдж-Халифы. Номера здесь — это полноценные апартаменты с отдельной гостиной и балконом, а из части сьютов башню видно прямо из окна.',
+      'Уникальный пятизвёздочный оазис с пышным зелёным садом и большим бассейном прямо через дорогу от The Dubai Mall и Бурдж-Халифы. Редкое сочетание курортной территории и самого центра.',
     dadNote:
-      'В бюджет 180 тыс. ₽ с перелётом попадает тариф без питания (177 005 ₽, Pegas) — а в номере есть своя кухня и в 5 минутах десятки кафе Dubai Mall. С завтраками BB — от 197 109 ₽.',
+      'Топ-вариант для отдыха с папой: 5 звёзд, 6 минут пешком до башни, тихий зелёный двор, легендарный английский паб Double Decker в отеле — и всё это с перелётом и завтраками за 162 240 ₽.',
     pros: [
-      '450 метров до Бурдж-Халифы и поющих фонтанов — можно гулять каждый вечер пешком',
-      'Очень просторные апартаменты (от 60 м²) с отдельной гостиной и кухней',
-      'Высокий рейтинг гостей 9.0/10 и реальный вид на башню из части сьютов',
-      'Бесплатный шаттл до городского пляжа Kite Beach'
+      'Всего 500 метров (6 мин пешком) до входа в Dubai Mall и поющих фонтанов',
+      'Полноценные 5★ с перелётом и швейцарскими завтраками BB за 162 240 ₽ (SPACE TRAVEL)',
+      'Редкая для Даунтауна зелёная парковая территория с большим подогреваемым бассейном',
+      'В отеле есть отличный паб Double Decker, рестораны, спа и сауна'
     ],
     nuances: [
-      'За 177 005 ₽ идёт тариф RO (без питания); с завтраками в отеле цена 197 109 ₽',
-      'Отель безалкогольный — но в 3–5 минутах пешком полно ресторанов с барами в центре'
+      'Отель в классическом стиле — спокойный и основательный, без ультра-футуризма',
+      'Полупансион HB на эти даты в базовой выдаче не представлен — в основном завтраки BB'
     ]
   },
   {
@@ -57,12 +58,13 @@ const HOTELS = [
     distanceText: '700 м · 9 мин пешком',
     distanceShort: '700 м',
     modeShort: '9 мин пешком',
-    price: 162579,
-    priceNote: 'без питания (RO), Amigo S',
+    price: 176955,
+    priceNote: 'с завтраками (BB), Amigo S',
     priceBB: 176955,
     priceBBOp: 'Amigo S',
-    priceHB: 219284,
-    meal: 'RO 162 579 ₽ · Завтраки BB 176 955 ₽',
+    priceHB: null,
+    priceHBOp: null,
+    meal: 'Завтраки (BB) — 176 955 ₽',
     flight: 'С перелётом из Москвы, 01–07.03.2027',
     beach: 'Бесплатный шаттл на пляж La Mer / Kite Beach',
     pool: 'Подогреваемый бассейн с прямым видом на Бурдж-Халифу',
@@ -75,16 +77,61 @@ const HOTELS = [
     pitch:
       'Один из самых любимых отелей прямо через дорогу от Dubai Mall. С бассейновой террасы открывается открыточный вид на Бурдж-Халифу, внутри всё свежее, чистое и без пафосной наценки.',
     dadNote:
-      'Укладывается в 180 тыс. ₽ с перелётом даже с завтраками (176 955 ₽, Amigo S) — и при этом один из самых высоких рейтингов в центре (9.5/10).',
+      'Даже с завтраками и перелётом укладывается в бюджет (176 955 ₽, Amigo S) — один из самых высоких рейтингов гостей в центре (9.5/10) и отличные завтраки в ресторане The Daily.',
     pros: [
       '9 минут пешком до входа в Dubai Mall и 10 минут до поющих фонтанов',
       'Открытый бассейн с лежаками и прямым видом на Бурдж-Халифу',
-      'С перелётом и завтраками BB выходит 176 955 ₽ на двоих (без питания — 162 579 ₽)',
-      'Бесплатный трансфер на пляж, своя кофейня и мини-маркет 24/7'
+      'Очень высокий рейтинг гостей 9.5/10, вкусные завтраки, кофейня и мини-маркет 24/7',
+      'Бесплатный трансфер на пляж и свежие современные номера'
     ],
     nuances: [
-      'Номера компактные (26 м²) и без балконов — вариант для тех, кто в номере в основном спит',
-      'Очень быстро раскупается на начало марта'
+      'Номера компактные (26 м²) и без балконов — вариант для тех, кто много гуляет',
+      'По цене с завтраками (176 955 ₽) идёт у верхней границы бюджета'
+    ]
+  },
+  {
+    id: 'paramount-midtown',
+    name: 'Paramount Hotel Midtown',
+    shortName: 'Paramount Midtown 5★',
+    stars: 5,
+    starsLabel: '5★ Небоскрёб',
+    rating: '9.5 / 10',
+    district: 'Downtown / край Business Bay',
+    category: 'walk',
+    categoryLabel: 'Пешком до башни',
+    distanceMeters: 1000,
+    distanceText: '1,0 км · 12 мин пешком',
+    distanceShort: '1,0 км',
+    modeShort: '12 мин пешком',
+    price: 162752,
+    priceNote: 'с завтраками (BB), SPACE TRAVEL',
+    priceBB: 162752,
+    priceBBOp: 'SPACE TRAVEL',
+    priceHB: null,
+    priceHBOp: null,
+    meal: 'Завтраки (BB) — 162 752 ₽',
+    flight: 'С перелётом из Москвы, 01–07.03.2027',
+    beach: 'Бесплатный шаттл на пляж + 12 мин на такси до Jumeirah',
+    pool: 'Знаменитый инфинити-бассейн Malibu Sky на 64-м этаже с видом на башню',
+    airport: '15 мин от аэропорта DXB',
+    roomHighlight: 'Стильные номера 38 м² с балконом в стиле Голливуда',
+    badge: 'Бассейн на 64 этаже',
+    image: 'images/paramount-midtown.jpg',
+    sletatUrl: 'https://sletat.ru/uae/downtown_dubai/paramount_hotel_midtown/',
+    levelTravelUrl: 'https://level.travel/hotels/9119047-Paramount_Hotel_Midtown',
+    pitch:
+      'Эффектная современная «пятёрка» с рейтингом 9.5/10 всего в километре от Бурдж-Халифы. Главная фишка — панорамный инфинити-бассейн и бар Malibu Sky Lounge на 64-м этаже с головокружительным видом на город.',
+    dadNote:
+      'Максимум вау-эффекта за 162 752 ₽ с перелётом и завтраками (SPACE TRAVEL): 5 звёзд, просторные номера с балконами, кинотеатр-атмосфера и вид с 64-го этажа.',
+    pros: [
+      'Знаменитый инфинити-бассейн на 64-м этаже с панорамой на Бурдж-Халифу и закат',
+      'Полноценные 5★ с перелётом и завтраками BB за 162 752 ₽ на двоих',
+      'Рейтинг гостей 9.5/10, свежий отель, номера с балконами и классные рестораны с баром',
+      '12–14 минут пешком до Дубайской оперы, фонтанов и Бурдж-Халифы (или 4 мин такси)'
+    ],
+    nuances: [
+      'Вечером у бассейна на 64-м этаже популярный лаунж — столики на закат лучше занимать заранее',
+      'В бюджет 180 тыс. ₽ входит вариант с завтраками BB'
     ]
   },
   {
@@ -102,26 +149,27 @@ const HOTELS = [
     distanceShort: '1,1 км',
     modeShort: '12 мин пешком',
     price: 148770,
-    priceNote: 'завтраки BB или HB, SPACE TRAVEL',
+    priceNote: 'завтрак + ужин (HB!), SPACE TRAVEL',
     priceBB: 148770,
     priceBBOp: 'SPACE TRAVEL',
     priceHB: 148770,
-    meal: 'Завтраки BB / Полупансион HB 148 770 ₽',
+    priceHBOp: 'SPACE TRAVEL',
+    meal: 'Завтраки BB или Полупансион HB — 148 770 ₽',
     flight: 'С перелётом из Москвы, 01–07.03.2027',
     beach: 'Бесплатный шаттл на Kite Beach',
     pool: 'Большой открытый бассейн с террасой, сауна и спа',
     airport: '15 мин от аэропорта DXB',
-    roomHighlight: 'Классические номера 36 м² напротив Dubai Mall',
-    badge: 'Полупансион в бюджете',
+    roomHighlight: 'Классические номера 36 м² прямо напротив Dubai Mall',
+    badge: 'Завтрак + ужин 149к',
     image: 'images/millennium-central.jpg',
     sletatUrl: 'https://sletat.ru/uae/downtown_dubai/millennium_central_downtown_hotel/',
     levelTravelUrl: 'https://level.travel/hotels/9071411-Millennium_Central_Downtown_Hotel_Ex_M_Hotel_Downtown_By_Millennium',
     pitch:
       'Солидный классический городской отель прямо напротив The Dubai Mall. До Бурдж-Халифы можно прогуляться за 12 минут, а вечером отдохнуть у бассейна или заглянуть в бар при отеле.',
     dadNote:
-      'Находка по цене: прямо сейчас SPACE TRAVEL отдаёт тур на двоих с перелётом и питанием BB/HB (завтрак + ужин!) всего за 148 770 ₽ — ещё и с собственным спортбаром в отеле.',
+      'Супер-предложение по питанию: SPACE TRAVEL отдаёт тур на двоих с перелётом и сразу ПОЛУПАНСИОНОМ HB (завтрак + ужин!) за 148 770 ₽ — ещё и с собственным спортбаром в здании.',
     pros: [
-      'С перелётом и завтраками (и даже полупансионом HB!) — 148 770 ₽ за двоих (RO — 144 272 ₽)',
+      'С перелётом, завтраками и ужинами (полупансион HB!) — всего 148 770 ₽ за двоих',
       'Буквально через дорогу от The Dubai Mall, 12 минут пешком до Бурдж-Халифы',
       'Полноценные просторные номера 36 м² в спокойном классическом стиле',
       'Есть спортбар, паб, рестораны и подогреваемый бассейн на территории'
@@ -132,47 +180,48 @@ const HOTELS = [
     ]
   },
   {
-    id: 'damac-maison',
-    name: 'DAMAC Maison Canal Views',
-    shortName: 'DAMAC Maison 5★',
+    id: 'renaissance-business-bay',
+    name: 'Renaissance Business Bay',
+    shortName: 'Renaissance 5★',
     stars: 5,
-    starsLabel: '5★ Апарт-отель',
-    rating: '9.7 / 10',
-    district: 'Business Bay / край Downtown',
+    starsLabel: '5★ Marriott у канала',
+    rating: '9.5 / 10',
+    district: 'Business Bay',
     category: 'canal',
     categoryLabel: 'У канала · 5★',
-    distanceMeters: 1400,
-    distanceText: '1,4 км · 5 мин на такси',
-    distanceShort: '1,4 км',
+    distanceMeters: 1500,
+    distanceText: '1,5 км · 5 мин на такси',
+    distanceShort: '1,5 км',
     modeShort: '5 мин такси',
-    price: 180920,
-    priceNote: 'без питания (RO), Online Express',
-    priceBB: 211361,
-    priceBBOp: 'ICS Travel Group',
-    priceHB: null,
-    meal: 'RO 180 920 ₽ · Завтраки BB 211 361 ₽',
+    price: 144063,
+    priceNote: 'завтраки BB (HB 170 456 ₽), Sunmar',
+    priceBB: 144063,
+    priceBBOp: 'Sunmar',
+    priceHB: 170456,
+    priceHBOp: 'Sunmar',
+    meal: 'Завтраки BB 144 063 ₽ · Полупансион HB 170 456 ₽',
     flight: 'С перелётом из Москвы, 01–07.03.2027',
-    beach: 'Бесплатный шаттл на пляж и в Dubai Mall',
-    pool: 'Подогреваемый бассейн у канала, джакузи, сауна и хамам',
+    beach: 'Бесплатный шаттл на пляж + 12 мин такси до Jumeirah',
+    pool: 'Открытый подогреваемый бассейн, спа-центр, джакузи и сауна',
     airport: '16 мин от аэропорта DXB',
-    roomHighlight: 'Люксы от 50 м² с балконом и кухней',
-    badge: 'Топ-рейтинг 9.7/10',
-    image: 'images/damac-maison.jpg',
-    sletatUrl: 'https://sletat.ru/uae/business_bay/damac_maison_canal_views/',
-    levelTravelUrl: 'https://level.travel/hotels/9020651-Damac_Maison_Canal_Views_Hotel',
+    roomHighlight: 'Стильные номера 5★ сети Marriott с панорамными окнами',
+    badge: '5★ Marriott · HB 170к',
+    image: 'images/renaissance-business-bay.jpg',
+    sletatUrl: 'https://sletat.ru/uae/business_bay/renaissance_business_bay/',
+    levelTravelUrl: 'https://sletat.ru/uae/business_bay/renaissance_business_bay/',
     pitch:
-      'Пятизвёздочные апартаменты с самым высоким рейтингом в подборке (9.7/10) прямо у воды на границе Даунтауна и Business Bay. Светлые люксы с балконами, спа-зоной и шаттлом к Dubai Mall.',
+      'Премиальная «пятёрка» сети Marriott Bonvoy на набережной Dubai Water Canal с рейтингом 9.5/10 и видом на шпиль Бурдж-Халифы. Отличная кухня, бары, спа и безупречный сервис.',
     dadNote:
-      'Без питания с перелётом выходит ровно по верхней границе (180 920 ₽, Online Express), а в номере есть своя кухня. Если брать с завтраками отеля — уже 211 361 ₽.',
+      'Один из сильнейших вариантов подборки: 5 звёзд Marriott за 144 063 ₽ с завтраками или 170 456 ₽ с завтраками и ужинами (HB, Sunmar) — и всего 5 минут до Бурдж-Халифы.',
     pros: [
-      'Самый высокий рейтинг гостей в подборке — 9.7/10, уровень 5★',
-      'Просторные апартаменты с балконами и видом на Dubai Water Canal',
-      'Всего 5 минут на такси или бесплатном шаттле до Бурдж-Халифы и Dubai Mall',
-      'Отличная спа-зона: подогреваемый бассейн, сауна, парная и тренажёрный зал'
+      'Уровень 5★ Marriott и рейтинг 9.5/10 по удивительно низкой цене: 144 063 ₽ (BB) или 170 456 ₽ (HB)',
+      '5 минут на такси до Бурдж-Халифы и Dubai Mall, красивая набережная прямо у входа',
+      'Высочайшее качество завтраков и ужинов, в отеле есть бары и стейк-ресторан',
+      'Большой бассейн с подогревом, отличный спа и тренажёрный зал'
     ],
     nuances: [
-      'В 181 тыс. ₽ входит тариф RO (без питания); завтраки BB поднимают чек до 211 361 ₽',
-      'Отель безалкогольный (бары и рестораны у канала в 5 минутах ходьбы)'
+      'До Бурдж-Халифы и метро удобнее ездить на такси (5 мин, ~15–20 AED)',
+      'Быстро разбирают акционные тарифы Sunmar на март'
     ]
   },
   {
@@ -180,42 +229,43 @@ const HOTELS = [
     name: 'Rose Rayhaan by Rotana',
     shortName: 'Rose Rayhaan',
     stars: 4,
-    starsLabel: '4★ Небоскрёб',
+    starsLabel: '4★ Небоскрёб у метро',
     rating: '9.0 / 10',
     district: 'Sheikh Zayed Road / DIFC',
-    category: 'metro',
-    categoryLabel: 'Небоскрёб у метро',
+    category: 'walk',
+    categoryLabel: '1 ост. метро до башни',
     distanceMeters: 1700,
     distanceText: '1,7 км · 1 остановка метро',
     distanceShort: '1,7 км',
     modeShort: '3 мин метро',
     price: 140433,
-    priceNote: 'с завтраками (BB), Sunmar',
+    priceNote: 'завтраки BB (HB 153 631 ₽), Sunmar',
     priceBB: 140433,
     priceBBOp: 'Sunmar',
     priceHB: 153631,
-    meal: 'Завтраки BB 140 433 ₽ · HB 153 631 ₽',
+    priceHBOp: 'Sunmar',
+    meal: 'Завтраки BB 140 433 ₽ · Полупансион HB 153 631 ₽',
     flight: 'С перелётом из Москвы, 01–07.03.2027',
     beach: '12 мин на такси до Jumeirah / La Mer',
     pool: 'Открытый бассейн на террасе, сауна, парная, фитнес',
     airport: '12 мин от аэропорта DXB',
     roomHighlight: '72 этажа (333 м), панорамные окна с видом на башню',
-    badge: 'Выгодные BB · 140к',
+    badge: 'Лучшая цена BB · 140к',
     image: 'images/rose-rayhaan.jpg',
     sletatUrl: 'https://sletat.ru/uae/bur_dubai/rose_rayhaan_by_rotana/',
     levelTravelUrl: 'https://level.travel/hotels/155227-Rose_Rayhaan_Rotana',
     pitch:
       'Знаменитый 72-этажный небоскрёб сети Rotana на главной магистрали города. Станция метро Financial Centre буквально за углом — одна остановка до Бурдж-Халифы и прямая ветка до Dubai Marina.',
     dadNote:
-      'Лучшее сочетание цены с завтраками и удобства: 140 433 ₽ за двоих с перелётом (Sunmar), а полупансион (завтрак + ужин) стоит всего 153 631 ₽!',
+      'Самый выгодный тур с завтраками (140 433 ₽), а с полупансионом (завтрак + ужин, HB) стоит всего 153 631 ₽ (Sunmar) — метро в 2 минутах экономит время и такси.',
     pros: [
-      'Отличная живая цена: 140 433 ₽ с завтраками BB или 153 631 ₽ с полупансионом HB (Sunmar)',
+      'Лучшая цена с питанием: 140 433 ₽ (завтраки BB) или 153 631 ₽ (завтрак + ужин HB, Sunmar)',
       '1 остановка на метро (3 минуты) или 5 минут на такси до Бурдж-Халифы и Dubai Mall',
       'Жизнь в настоящем небоскрёбе высотой 333 метра с панорамными видами',
       'Рейтинг 9.0/10, сильные завтраки сети Rotana и 12 минут до аэропорта DXB'
     ],
     nuances: [
-      'Как и вся линейка Rayhaan, отель безалкогольный (рестораны и бары DIFC в 5 минутах ходьбы)',
+      'Отель безалкогольный (рестораны и бары делового квартала DIFC в 5 минутах ходьбы)',
       'Расположен вдоль крупного проспекта — больше атмосферы мегаполиса, чем набережной'
     ]
   },
@@ -238,22 +288,23 @@ const HOTELS = [
     priceBB: 156402,
     priceBBOp: 'Sunmar',
     priceHB: null,
-    meal: 'Завтраки BB 156 402 ₽',
+    priceHBOp: null,
+    meal: 'Завтраки (BB) — 156 402 ₽',
     flight: 'С перелётом из Москвы, 01–07.03.2027',
     beach: 'Бесплатный шаттл на пляж и доступ к пляжу партнёрского отеля',
     pool: 'Видовой бассейн на террасе с видом на канал и небоскрёбы',
     airport: '16 мин от аэропорта DXB',
     roomHighlight: 'Современные номера 35–42 м², вид на канал или башню',
-    badge: 'Лучшие 5★ за 156к',
+    badge: '5★ у канала · 156к',
     image: 'images/canal-central.jpg',
     sletatUrl: 'https://sletat.ru/uae/business_bay/canal_central_hotel-business_bay/',
     levelTravelUrl: 'https://level.travel/hotels/9077499-Canal_Central_Business_Bay',
     pitch:
       'Полноценная пятизвёздочная гостиница с рейтингом 9.4/10 на набережной канала и эффектной террасой с бассейном. Внутри есть спортбар, стейк-ресторан и кальянная терраса.',
     dadNote:
-      'Очень сильный фаворит: настоящие 5 звёзд с завтраками и перелётом из Москвы за 156 402 ₽ (Sunmar) — остаётся приличный запас бюджета на прогулки и Бурдж-Халифу.',
+      'Отличный баланс: настоящие 5 звёзд с завтраками и перелётом из Москвы за 156 402 ₽ (Sunmar), спортбар с алкоголем и красивая набережная для вечерних прогулок.',
     pros: [
-      'Полноценные 5★ с завтраками BB и перелётом на двоих — всего 156 402 ₽ (Sunmar)',
+      'Полноценные 5★ с завтраками BB и перелётом на двоих — 156 402 ₽ (Sunmar)',
       'Высокий рейтинг 9.4/10 и шикарная терраса с бассейном с видом на город',
       'В отеле есть ресторан-бар с алкоголем (Lilly’s Social House) и вечерняя терраса',
       'Красивая прогулочная набережная вдоль Dubai Water Canal и 6 минут до башни'
@@ -264,84 +315,41 @@ const HOTELS = [
     ]
   },
   {
-    id: 'gevora-hotel',
-    name: 'Gevora Hotel',
-    shortName: 'Gevora Hotel',
-    stars: 4,
-    starsLabel: '4★ Небоскрёб 75 эт.',
-    rating: '8.4 / 10',
-    district: 'Sheikh Zayed Road / DIFC',
-    category: 'metro',
-    categoryLabel: 'Небоскрёб у метро',
-    distanceMeters: 1900,
-    distanceText: '1,9 км · 1 остановка метро',
-    distanceShort: '1,9 км',
-    modeShort: '4 мин метро',
-    price: 149281,
-    priceNote: 'с завтраками (BB), SPACE TRAVEL',
-    priceBB: 149281,
-    priceBBOp: 'SPACE TRAVEL',
-    priceHB: 164542,
-    meal: 'Завтраки BB 149 281 ₽ · HB 164 542 ₽',
-    flight: 'С перелётом из Москвы, 01–07.03.2027',
-    beach: '12 мин на такси до пляжа Jumeirah',
-    pool: 'Бассейн на 12-м этаже + смотровая на крыше 75-го этажа',
-    airport: '12 мин от аэропорта DXB',
-    roomHighlight: 'Просторные номера от 46 м² в башне 356 метров',
-    badge: 'Смотровая 75 этаж',
-    image: 'images/gevora-hotel.jpg',
-    sletatUrl: 'https://sletat.ru/uae/bur_dubai/gevora_hotel/',
-    levelTravelUrl: 'https://level.travel/hotels/9074982-Gevora_Hotel',
-    pitch:
-      'Легендарная 75-этажная башня с золотым шпилем — один из самых высоких отелей мира (356 м). На самой крыше работает панорамная терраса с видом на Бурдж-Халифу, а номера начинаются от 46 м².',
-    dadNote:
-      'С перелётом и завтраками выходит 149 281 ₽ (RO — 146 894 ₽, полупансион HB — 164 542 ₽). Огромные номера, метро в 3 минутах и собственная смотровая на крыше.',
-    pros: [
-      '149 281 ₽ с завтраками BB (или 164 542 ₽ с полупансионом HB, SPACE TRAVEL) при номерах 46+ м²',
-      'Панорамная крыша Highest View Lounge на 75-м этаже с видом на Бурдж-Халифу',
-      'Станция метро Financial Centre в 3 минутах — 1 остановка до Dubai Mall',
-      'Быстрая дорога из аэропорта (12 мин) и рядом Музей Будущего'
-    ],
-    nuances: [
-      'Отель полностью безалкогольный',
-      'Из-за масштаба башни утром в час пик бывают небольшие ожидания лифтов'
-    ]
-  },
-  {
     id: 'grand-mercure-business-bay',
     name: 'Grand Mercure Business Bay',
     shortName: 'Grand Mercure Canal',
     stars: 4,
-    starsLabel: '4★ (ex. Gulf Court)',
+    starsLabel: '4★ Accor у канала',
     rating: '9.2 / 10',
     district: 'Business Bay',
     category: 'canal',
-    categoryLabel: 'У канала · Лучшая цена',
+    categoryLabel: 'У канала · 4★',
     distanceMeters: 2100,
     distanceText: '2,1 км · 7 мин на такси',
     distanceShort: '2,1 км',
     modeShort: '7 мин такси',
     price: 142560,
-    priceNote: 'с завтраками (BB), FUN&SUN',
+    priceNote: 'завтраки BB (HB 171 533 ₽), FUN&SUN',
     priceBB: 142560,
     priceBBOp: 'FUN&SUN',
-    priceHB: null,
-    meal: 'RO 135 344 ₽ · Завтраки BB 142 560 ₽',
+    priceHB: 171533,
+    priceHBOp: 'SPACE TRAVEL',
+    meal: 'Завтраки BB 142 560 ₽ · Полупансион HB 171 533 ₽',
     flight: 'С перелётом из Москвы, 01–07.03.2027',
     beach: 'Бесплатный шаттл на пляж и к Dubai Mall',
     pool: 'Открытый подогреваемый бассейн, спа, спорт-лаунж',
     airport: '17 мин от аэропорта DXB',
     roomHighlight: 'Свежие номера 34 м² с видом на воду канала',
-    badge: 'Лучшая цена · 9.2/10',
+    badge: 'BB 143к · HB 172к',
     image: 'images/grand-mercure.jpg',
     sletatUrl: 'https://sletat.ru/uae/business_bay/grand_mercure_business_bay/',
     levelTravelUrl: 'https://level.travel/hotels/9077402-Grand_Mercure_Business_Bay_Ex_Gulf_Court_Hotel_Business_Bay',
     pitch:
-      'Сбалансированный отель под управлением Accor прямо на берегу канала Business Bay. Минимальный чек в подборке при высоком рейтинге 9.2/10, бассейне, спа и бесплатном шаттле до Dubai Mall.',
+      'Сбалансированный отель под управлением Accor прямо на берегу канала Business Bay. Очень приятный чек при высоком рейтинге 9.2/10, бассейне, спа, барах и бесплатном шаттле до Dubai Mall.',
     dadNote:
-      'Самая выгодная цена: с перелётом и завтраками всего 142 560 ₽ (FUN&SUN), без питания — 135 344 ₽. Отличный вариант, чтобы оставить бюджет на рестораны и экскурсии.',
+      'Выгодно в обоих форматах: завтраки BB с перелётом стоят 142 560 ₽ (FUN&SUN), а полупансион (завтрак + ужин HB) — 171 533 ₽ (SPACE TRAVEL).',
     pros: [
-      'Лучшая цена на двоих с перелётом: 135 344 ₽ (RO) или 142 560 ₽ с завтраками BB (FUN&SUN)',
+      'С перелётом и завтраками BB — 142 560 ₽ (FUN&SUN), с полупансионом HB — 171 533 ₽',
       'Высокий рейтинг 9.2/10, красивая набережная Dubai Water Canal прямо у входа',
       'В отеле есть спортбар, рестораны и спа — удобно отдыхать вечером на месте',
       '7 минут на такси до Бурдж-Халифы, плюс ходит бесплатный отельный шаттл'
@@ -353,7 +361,7 @@ const HOTELS = [
   }
 ];
 
-const STORAGE_KEY = 'dubai-dad-picks-v1';
+const STORAGE_KEY = 'dubai-dad-picks-v2';
 
 const state = {
   filter: 'all',
@@ -525,18 +533,18 @@ function buildDadMessage() {
   if (picked.length === 1) {
     const h = picked[0];
     return [
-      `Пап, давай возьмём этот отель в Дубае на 1–7 марта 2027 (6 ночей, с перелётом из Москвы):`,
+      `Пап, давай возьмём этот отель в Дубае на 1–7 марта 2027 (6 ночей, с перелётом из Москвы и питанием):`,
       `${h.name} (${h.starsLabel}, рейтинг ${h.rating})`,
       `Район: ${h.district} — ${h.distanceText} до Бурдж-Халифы`,
-      `Тур на двоих с перелётом: от ${formatRub(h.price)} (${h.priceNote})`,
+      `Тур на двоих с перелётом: ${h.meal}`,
       `Ссылка на туры: ${h.sletatUrl}`
     ].join('\n');
   }
 
-  const lines = ['Пап, вот отели в Дубае на 1–7 марта 2027 (6 ночей, с перелётом из Москвы), которые мы выбрали:'];
+  const lines = ['Пап, вот отели в Дубае на 1–7 марта 2027 (6 ночей, с перелётом из Москвы и питанием), которые мы выбрали:'];
   picked.forEach((h, i) => {
     const starMark = h.id === state.favoriteId ? ' ★ главный вариант' : '';
-    lines.push(`${i + 1}. ${h.name} — ${h.distanceText} до Бурдж-Халифы, от ${formatRub(h.price)} (${h.priceNote})${starMark}`);
+    lines.push(`${i + 1}. ${h.name} — ${h.distanceText} до Бурдж-Халифы, ${h.meal}${starMark}`);
   });
   return lines.join('\n');
 }
@@ -555,11 +563,12 @@ function renderRuler() {
   el.ruler.innerHTML = byDist
     .map((h) => {
       const picked = state.picks.includes(h.id);
+      const mealTag = h.priceHB ? 'BB/HB' : 'BB';
       return `
         <button type="button" class="ruler-stop ${picked ? 'is-picked' : ''}" data-jump="${h.id}" role="listitem">
           <span class="ruler-dist">${h.distanceShort}</span>
           <span class="ruler-name">${h.shortName}</span>
-          <span class="ruler-mode">${h.modeShort} · от ${Math.round(h.price / 1000)}к</span>
+          <span class="ruler-mode">${h.modeShort} · ${Math.round(h.price / 1000)}к (${mealTag})</span>
         </button>
       `;
     })
@@ -567,7 +576,11 @@ function renderRuler() {
 }
 
 function getVisibleHotels() {
-  let list = HOTELS.filter((h) => (state.filter === 'all' ? true : h.category === state.filter));
+  let list = HOTELS.filter((h) => {
+    if (state.filter === 'all') return true;
+    if (state.filter === 'hb') return Boolean(h.priceHB);
+    return h.category === state.filter;
+  });
   if (state.sort === 'distance') {
     list.sort((a, b) => a.distanceMeters - b.distanceMeters);
   } else if (state.sort === 'price-asc') {
@@ -626,7 +639,7 @@ function renderGrid() {
                 <span>${h.distanceText}</span>
               </div>
               <div class="spec-item">
-                <strong>Тарифы с перелётом (2 взр.)</strong>
+                <strong>Питание и перелёт (2 взр.)</strong>
                 <span>${h.meal}</span>
               </div>
               <div class="spec-item">
@@ -685,24 +698,20 @@ function renderCompare() {
     </thead>
     <tbody>
       <tr>
-        <th>Мин. тур с перелётом</th>
-        ${picked.map((h) => `<td><strong>${formatRub(h.price)}</strong><br><small>${h.priceNote}</small></td>`).join('')}
-      </tr>
-      <tr>
         <th>С завтраками (BB)</th>
-        ${picked.map((h) => `<td>${h.priceBB ? `${formatRub(h.priceBB)} (${h.priceBBOp})` : '—'}</td>`).join('')}
+        ${picked.map((h) => `<td><strong>${formatRub(h.priceBB)}</strong><br><small>${h.priceBBOp}</small></td>`).join('')}
       </tr>
       <tr>
-        <th>Полупансион (HB)</th>
-        ${picked.map((h) => `<td>${h.priceHB ? formatRub(h.priceHB) : '—'}</td>`).join('')}
+        <th>Завтрак + ужин (HB)</th>
+        ${picked.map((h) => `<td>${h.priceHB ? `<strong>${formatRub(h.priceHB)}</strong><br><small>${h.priceHBOp}</small>` : 'только BB в этом бюджете'}</td>`).join('')}
       </tr>
       <tr>
         <th>До Бурдж-Халифы</th>
         ${picked.map((h) => `<td>${h.distanceText}</td>`).join('')}
       </tr>
       <tr>
-        <th>Рейтинг и район</th>
-        ${picked.map((h) => `<td>★ ${h.rating} · ${h.district}</td>`).join('')}
+        <th>Звёзды и рейтинг</th>
+        ${picked.map((h) => `<td>${h.starsLabel} · ★ ${h.rating}</td>`).join('')}
       </tr>
       <tr>
         <th>Номера</th>
@@ -786,6 +795,7 @@ function openModal(id) {
   if (!h) return;
   const isPicked = state.picks.includes(h.id);
   const isFav = state.favoriteId === h.id;
+  const hasSeparateLT = h.levelTravelUrl && h.levelTravelUrl !== h.sletatUrl;
 
   el.modalBody.innerHTML = `
     <img src="${h.image}" alt="${h.name}" class="modal-hero" />
@@ -814,11 +824,11 @@ function openModal(id) {
         </div>
         <div class="spec-item">
           <strong>С завтраками (BB)</strong>
-          <span>${h.priceBB ? `${formatRub(h.priceBB)} (${h.priceBBOp})` : 'уточнять'}</span>
+          <span>${formatRub(h.priceBB)} (${h.priceBBOp})</span>
         </div>
         <div class="spec-item">
-          <strong>Полупансион (HB)</strong>
-          <span>${h.priceHB ? formatRub(h.priceHB) : 'не представлен в базовой выдаче'}</span>
+          <strong>Завтрак + ужин (HB)</strong>
+          <span>${h.priceHB ? `${formatRub(h.priceHB)} (${h.priceHBOp})` : 'в этом бюджете — завтраки BB'}</span>
         </div>
       </div>
 
@@ -849,9 +859,7 @@ function openModal(id) {
         <a href="${h.sletatUrl}" class="btn btn-subtle" target="_blank" rel="noopener noreferrer">
           Слетать.ру
         </a>
-        <a href="${h.levelTravelUrl}" class="btn btn-subtle" target="_blank" rel="noopener noreferrer">
-          Level.Travel
-        </a>
+        ${hasSeparateLT ? `<a href="${h.levelTravelUrl}" class="btn btn-subtle" target="_blank" rel="noopener noreferrer">Level.Travel</a>` : ''}
         <button type="button" class="fav-btn ${isFav ? 'is-active' : ''}" data-modal-fav="${h.id}">
           ${isFav ? '★ Главный вариант' : '☆ Сделать главным'}
         </button>
