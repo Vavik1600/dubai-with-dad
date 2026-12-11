@@ -21,6 +21,7 @@ const HOTELS = [
     roomHighlight: 'Просторные сьюты от 60 м² с гостиной и балконом',
     badge: 'Ближе всех к башне',
     image: 'images/ramada-downtown.jpg',
+    bookingUrl: 'https://level.travel/hotels/united_arab_emirates/dubai/ramada_downtown_dubai',
     pitch:
       'Буквально в пяти минутах от поющих фонтанов и Бурдж-Халифы. Номера здесь — это полноценные апартаменты с отдельной гостиной и балконом, а из части сьютов башню видно прямо из окна.',
     dadNote:
@@ -58,6 +59,7 @@ const HOTELS = [
     roomHighlight: 'Светлые номера 26 м², раздельные кровати Twin',
     badge: 'Хит по отзывам',
     image: 'images/rove-downtown.jpg',
+    bookingUrl: 'https://level.travel/hotels/united_arab_emirates/dubai/rove_downtown',
     pitch:
       'Один из самых любимых отелей прямо через дорогу от Dubai Mall. С бассейновой террасы открывается открыточный вид на Бурдж-Халифу, внутри всё свежее, чистое и без пафосной наценки.',
     dadNote:
@@ -95,6 +97,7 @@ const HOTELS = [
     roomHighlight: 'Классические номера 36 м² с большими окнами',
     badge: 'Спокойный центр',
     image: 'images/millennium-central.jpg',
+    bookingUrl: 'https://level.travel/hotels/united_arab_emirates/dubai/millennium_central_downtown',
     pitch:
       'Солидный классический городской отель в тихой части Даунтауна. До Dubai Mall можно спокойно прогуляться за 12 минут, а вечером отдохнуть у бассейна или заглянуть в бар при отеле.',
     dadNote:
@@ -132,6 +135,7 @@ const HOTELS = [
     roomHighlight: 'Люксы от 50 м² с балконом и видом на канал',
     badge: 'Люксы 5★ у воды',
     image: 'images/damac-maison.jpg',
+    bookingUrl: 'https://level.travel/hotels/united_arab_emirates/dubai/damac_maison_canal_views',
     pitch:
       'Пятизвёздочные апартаменты прямо у воды на границе Даунтауна и Business Bay. Светлые номера с балконами, спа-зоной и бесплатным шаттлом к Dubai Mall за пять минут.',
     dadNote:
@@ -169,6 +173,7 @@ const HOTELS = [
     roomHighlight: '72 этажа (333 м), панорамные окна в пол',
     badge: 'Метро в 2 минутах',
     image: 'images/rose-rayhaan.jpg',
+    bookingUrl: 'https://level.travel/hotels/united_arab_emirates/dubai/rose_rayhaan_by_rotana',
     pitch:
       'Знаменитый 72-этажный небоскрёб сети Rotana на главной артерии города. Станция метро Financial Centre буквально за углом — одна остановка до Бурдж-Халифы и прямая ветка до Dubai Marina.',
     dadNote:
@@ -206,6 +211,7 @@ const HOTELS = [
     roomHighlight: 'Современные номера 35–42 м², вид на канал или башню',
     badge: 'Лучший вид с бассейна',
     image: 'images/canal-central.jpg',
+    bookingUrl: 'https://level.travel/hotels/united_arab_emirates/dubai/canal_central_hotel_business_bay',
     pitch:
       'Полноценная пятизвёздочная гостиница на набережной канала с одним из самых фотогеничных бассейнов в Business Bay — отсюда открывается вид сразу на воду и шпиль Бурдж-Халифы.',
     dadNote:
@@ -243,6 +249,7 @@ const HOTELS = [
     roomHighlight: 'Просторные номера от 46 м² в башне 356 метров',
     badge: 'Смотровая на 75 этаже',
     image: 'images/gevora-hotel.jpg',
+    bookingUrl: 'https://level.travel/hotels/united_arab_emirates/dubai/gevora_hotel',
     pitch:
       'Легендарная 75-этажная башня с золотым шпилем — один из самых высоких отелей мира (356 м). На самой крыше работает панорамная терраса с видом на Бурдж-Халифу, а номера начинаются от 46 м².',
     dadNote:
@@ -280,6 +287,7 @@ const HOTELS = [
     roomHighlight: 'Свежие номера 34 м² с видом на воду канала',
     badge: 'Лучшая цена',
     image: 'images/grand-mercure.jpg',
+    bookingUrl: 'https://level.travel/hotels/united_arab_emirates/dubai/gulf_court_hotel_business_bay',
     pitch:
       'Сбалансированный отель под управлением Accor прямо на берегу канала Business Bay. Самый доступный чек в подборке, при этом есть бассейн, спа, спортбар и бесплатный шаттл до Dubai Mall.',
     dadNote:
@@ -558,7 +566,7 @@ function renderGrid() {
               </div>
               <div class="price-box">
                 <span class="price-value">~${formatRub(h.price)}</span>
-                <span class="price-caption">на двоих · 6 ночей</span>
+                <span class="price-caption">ориентир за двоих · 6 ночей</span>
               </div>
             </div>
 
@@ -593,6 +601,7 @@ function renderGrid() {
                 ${isFav ? '★ Главный' : '☆ Главный'}
               </button>
               <button type="button" class="btn btn-subtle" data-detail="${h.id}">Подробнее</button>
+              <a href="${h.bookingUrl}" class="btn btn-subtle" target="_blank" rel="noopener noreferrer" title="Открыть живые цены на Level.Travel">Цены онлайн</a>
             </div>
           </div>
         </article>
@@ -791,6 +800,9 @@ function openModal(id) {
         <button type="button" class="btn btn-subtle" data-modal-send="${h.id}">
           Подставить название папе
         </button>
+        <a href="${h.bookingUrl}" class="btn btn-subtle" target="_blank" rel="noopener noreferrer">
+          Проверить цену на Level.Travel
+        </a>
         <button type="button" class="fav-btn ${isFav ? 'is-active' : ''}" data-modal-fav="${h.id}">
           ${isFav ? '★ Главный вариант' : '☆ Сделать главным'}
         </button>
