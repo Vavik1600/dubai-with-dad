@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Дубай с папой · 1–7 марта · Отели у Бурдж-Халифы</title>
+  <meta name="description" content="Подборка отелей в Дубае рядом с Бурдж-Халифой с 1 по 7 марта с вылетом из Москвы (150–180 тыс. ₽ на двоих). Выбираем вместе и отправляем название папе." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero" id="top">
+    <div class="hero-media">
+      <img src="images/hero-dubai.jpg" alt="Панорама Даунтауна Дубая и Бурдж-Халифы на закате" class="hero-img" />
+      <div class="hero-scrim"></div>
+    </div>
+
+    <nav class="topbar container" aria-label="Навигация">
+      <a href="#top" class="brand">Дубай · 1–7 марта</a>
+      <div class="topbar-links">
+        <a href="#distance-map">Близость к башне</a>
+        <a href="#hotels">Отели</a>
+        <a href="#send-dad" class="topbar-cta">Отправить папе <span class="topbar-count" id="nav-count" hidden>0</span></a>
+      </div>
+    </nav>
+
+    <div class="hero-content container">
+      <div class="hero-text">
+        <p class="hero-kicker">Подборка туров из Москвы на двоих</p>
+        <h1>Отдых в Дубае рядом с Бурдж-Халифой</h1>
+        <p class="hero-lead">
+          Восемь проверенных отелей в пешей доступности и в 5–7 минутах от главной башни.
+          Листаем вместе, отмечаем лучшие варианты и внизу сразу забираем название для отправки папе.
+        </p>
+        <div class="hero-actions">
+          <a href="#hotels" class="btn btn-primary">Смотреть отели</a>
+          <a href="#send-dad" class="btn btn-ghost">К полю отправки</a>
+        </div>
+      </div>
+
+      <dl class="trip-facts" aria-label="Параметры поездки">
+        <div class="fact">
+          <dt>Даты поездки</dt>
+          <dd>1–7 марта (6 ночей)</dd>
+        </div>
+        <div class="fact">
+          <dt>Вылет</dt>
+          <dd>Москва, прямой ~5,5 ч</dd>
+        </div>
+        <div class="fact">
+          <dt>Бюджет на двоих</dt>
+          <dd>150 – 180 тыс. ₽</dd>
+        </div>
+        <div class="fact">
+          <dt>Погода в марте</dt>
+          <dd>+27 °C, море +23 °C</dd>
+        </div>
+      </dl>
+    </div>
+  </header>
+
+  <main>
+    <section class="distance-band" id="distance-map" aria-labelledby="distance-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="distance-heading">Насколько близко к Бурдж-Халифе</h2>
+            <p class="section-sub">Нажмите на любой отель на шкале, чтобы сразу перейти к его карточке.</p>
+          </div>
+          <p class="included-note">В цену каждого тура заложены перелёт из Москвы туда-обратно, проживание 6 ночей на двоих, завтраки, трансфер и страховка.</p>
+        </div>
+
+        <div class="ruler-wrap">
+          <div class="ruler-origin">
+            <span class="tower-icon" aria-hidden="true">▲</span>
+            <div>
+              <strong>Бурдж-Халифа</strong>
+              <span>Dubai Mall и фонтаны · 0 м</span>
+            </div>
+          </div>
+          <div class="ruler-track" id="distance-ruler" role="list" aria-label="Шкала расстояний до Бурдж-Халифы">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hotels-section" id="hotels" aria-labelledby="hotels-heading">
+      <div class="container">
+        <div class="controls-bar">
+          <div>
+            <h2 id="hotels-heading">Восемь вариантов на выбор</h2>
+            <p class="section-sub">Нажимайте «Выбрать» на всех отелях, которые приглянулись, — их удобно сравнить и отправить папе.</p>
+          </div>
+
+          <div class="controls-right">
+            <div class="filter-group" role="tablist" aria-label="Фильтр по локации">
+              <button type="button" class="chip active" data-filter="all" role="tab" aria-selected="true">Все 8</button>
+              <button type="button" class="chip" data-filter="walk" role="tab" aria-selected="false">Пешком до башни</button>
+              <button type="button" class="chip" data-filter="canal" role="tab" aria-selected="false">У канала</button>
+              <button type="button" class="chip" data-filter="metro" role="tab" aria-selected="false">Небоскрёб у метро</button>
+            </div>
+
+            <label class="sort-wrap">
+              <span class="sr-only">Сортировка</span>
+              <select id="sort-select" class="sort-select" aria-label="Сортировка отелей">
+                <option value="distance">Сначала ближе к Бурдж-Халифе</option>
+                <option value="price-asc">Сначала дешевле</option>
+                <option value="stars-desc">Сначала 5 звёзд</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="hotel-grid" id="hotel-grid">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <section class="compare-section" id="compare" hidden aria-labelledby="compare-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="compare-heading">Сравнение выбранных отелей</h2>
+            <p class="section-sub">Выбрано несколько вариантов — удобно посмотреть разницу по расстоянию, звёздам и цене в одной таблице.</p>
+          </div>
+          <button type="button" class="btn btn-subtle" id="clear-picks-btn">Сбросить выбор</button>
+        </div>
+
+        <div class="compare-table-wrap">
+          <table class="compare-table" id="compare-table">
+            <!-- Populated by app.js -->
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="send-section" id="send-dad" aria-labelledby="send-heading">
+      <div class="container">
+        <div class="send-card">
+          <div class="send-header">
+            <div>
+              <h2 id="send-heading">Отправить название отеля папе</h2>
+              <p class="section-sub">
+                Все отели, которые вы отметили выше, автоматически попадают в это поле. Можно выбрать один главный вариант, подправить текст вручную и сразу скопировать или отправить в мессенджер.
+              </p>
+            </div>
+            <div class="format-switch" role="group" aria-label="Формат сообщения">
+              <button type="button" class="seg-btn active" data-format="name-only">Только название</button>
+              <button type="button" class="seg-btn" data-format="full">Название и детали тура</button>
+            </div>
+          </div>
+
+          <div class="quick-pick-row" aria-label="Быстрый выбор одного отеля">
+            <span class="quick-pick-label">Быстро подставить отель:</span>
+            <div class="quick-chips" id="quick-chips">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+
+          <div class="picked-summary" id="picked-summary">
+            <!-- Populated by app.js -->
+          </div>
+
+          <div class="send-field-group">
+            <label for="dad-hotel-field" class="field-label" id="field-label">Название выбранного отеля для папы</label>
+            <textarea
+              id="dad-hotel-field"
+              class="dad-field"
+              rows="3"
+              placeholder="Нажмите «Выбрать» на любом отеле выше или введите название вручную..."
+            ></textarea>
+            <p class="field-hint" id="field-hint">Поле можно редактировать свободно — например, дописать пару слов от себя.</p>
+          </div>
+
+          <div class="send-actions">
+            <button type="button" class="btn btn-primary" id="copy-text-btn">Скопировать название</button>
+            <a href="#" class="btn btn-messenger btn-tg" id="share-tg-btn" target="_blank" rel="noopener noreferrer">Открыть в Telegram</a>
+            <a href="#" class="btn btn-messenger btn-wa" id="share-wa-btn" target="_blank" rel="noopener noreferrer">Открыть в WhatsApp</a>
+            <button type="button" class="btn btn-subtle" id="copy-link-btn">Скопировать ссылку с выбором</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Ориентировочные цены туров на двоих из Москвы на 1–7 марта (6 ночей, завтраки). При заселении в отелях Дубая дополнительно оплачивается туристический налог Tourism Dirham (10–20 AED за номер в сутки).</p>
+      <a href="#top" class="back-top">Наверх</a>
+    </div>
+  </footer>
+
+  <!-- Sticky bottom shortlist dock -->
+  <div class="shortlist-dock" id="shortlist-dock" hidden aria-live="polite">
+    <div class="container dock-inner">
+      <div class="dock-left">
+        <span class="dock-count" id="dock-count">Выбрано: 0</span>
+        <div class="dock-names" id="dock-names"></div>
+      </div>
+      <div class="dock-actions">
+        <a href="#compare" class="btn btn-subtle btn-sm" id="dock-compare-btn" hidden>Сравнить</a>
+        <a href="#send-dad" class="btn btn-primary btn-sm">Отправить папе</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hotel detail modal -->
+  <dialog class="hotel-modal" id="hotel-modal" aria-labelledby="modal-title">
+    <div class="modal-shell">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Закрыть окно">✕</button>
+      <div class="modal-body" id="modal-body">
+        <!-- Populated by app.js -->
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
